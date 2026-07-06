@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Family-Owned Vineyard Tasting Menu</title>
+
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+
+    <div id="loader" class="loader">
+
+        <div class="spinner"></div>
+
+        <p>Loading Menu...</p>
+
+    </div>
+
+
+
+    <div id="networkStatus" class="network-status" aria-live="polite">
+    </div>
+
+
+
+
+    <header>
+
+        <h1>
+            🍷 Family-Owned Vineyard Tasting Menu
+        </h1>
+
+        <p>
+            Premium Collection of Wines
+        </p>
+
+    </header>
+
+
+
+
+    <main>
+
+
+
+
+        <section class="search-section">
+
+            <h2>Search Wine</h2>
+
+            <input type="text" id="searchInput" placeholder="Search Wine..." aria-label="Search Wine">
+
+        </section>
+
+
+
+
+
+        <section class="menu-section">
+
+            <h2>Our Selection</h2>
+
+            <ul id="wineList">
+
+            </ul>
+
+            <p id="emptyState" class="empty-state">
+
+                No Data Found 🍷
+
+            </p>
+
+        </section>
+
+
+
+
+
+        <section class="form-section">
+
+            <h2>Add New Wine</h2>
+
+            <form id="wineForm">
+
+                <!-- Wine Name -->
+
+                <div class="form-group">
+
+                    <label for="wineName">
+
+                        Wine Name
+
+                    </label>
+
+                    <input type="text" id="wineName" placeholder="Enter Wine Name" aria-label="Wine Name">
+
+                    <small id="nameError"></small>
+
+                </div>
+
+
+                <!-- Wine Year -->
+
+                <div class="form-group">
+
+                    <label for="wineYear">
+
+                        Year
+
+                    </label>
+
+                    <input type="number" id="wineYear" placeholder="2024" aria-label="Wine Year">
+
+                    <small id="yearError"></small>
+
+                </div>
+
+
+
+
+
+                <button type="submit" id="addWineButton">
+
+                    Add Wine
+
+                </button>
+
+            </form>
+
+        </section>
+
+
+    </main>
+
+
+
+    <footer>
+
+        <p>
+
+            © 2026 Family-Owned Vineyard
+
+        </p>
+
+    </footer>
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

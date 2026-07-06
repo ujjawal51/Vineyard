@@ -1,0 +1,333 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+
+
+
+ body {
+     font-family: Arial, Helvetica, sans-serif;
+     background: #f4f4f4;
+     color: #222;
+     line-height: 1.6;
+ }
+
+
+
+
+ header {
+     background: #2c3e50;
+     color: white;
+     text-align: center;
+     padding: 25px;
+ }
+
+ header p {
+     margin-top: 8px;
+ }
+
+
+
+
+ main {
+     width: 90%;
+     max-width: 900px;
+     margin: 30px auto;
+ }
+
+
+
+
+ section {
+     background: white;
+     margin-bottom: 25px;
+     padding: 20px;
+     border-radius: 10px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, .1);
+ }
+
+ section h2 {
+     margin-bottom: 15px;
+ }
+
+
+
+
+ .search-section input {
+
+     width: 100%;
+     padding: 12px;
+     font-size: 16px;
+
+     border: 1px solid #ccc;
+     border-radius: 6px;
+
+ }
+
+
+
+ #wineList {
+
+     list-style: none;
+
+ }
+
+
+ #wineList li {
+
+     background: #ecf0f1;
+
+     padding: 12px;
+
+     margin-bottom: 10px;
+
+     border-radius: 6px;
+
+     display: flex;
+
+     justify-content: space-between;
+
+     align-items: center;
+
+ }
+
+
+
+
+ .empty-state {
+
+     text-align: center;
+
+     color: #888;
+
+     margin-top: 15px;
+
+     display: none;
+
+ }
+
+
+
+
+ .form-group {
+
+     margin-bottom: 20px;
+
+ }
+
+
+ label {
+
+     display: block;
+
+     margin-bottom: 8px;
+
+     font-weight: bold;
+
+ }
+
+
+ input {
+
+     width: 100%;
+
+     padding: 12px;
+
+     border: 1px solid #bbb;
+
+     border-radius: 6px;
+
+     font-size: 15px;
+
+ }
+
+
+
+ button {
+
+     width: 100%;
+
+     padding: 14px;
+
+     border: none;
+
+     background: #2c3e50;
+
+     color: white;
+
+     font-size: 16px;
+
+     border-radius: 6px;
+
+     cursor: pointer;
+
+     transition: .3s;
+
+ }
+
+
+ button:hover {
+
+     background: #1d2935;
+
+ }
+
+
+
+ .error {
+
+     color: red;
+
+     font-size: 13px;
+
+     margin-top: 5px;
+
+     display: block;
+
+ }
+
+
+ input.error-border {
+
+     border: 2px solid red;
+
+ }
+
+
+
+
+ .loader {
+
+     position: fixed;
+
+     top: 0;
+
+     left: 0;
+
+     width: 100%;
+
+     height: 100vh;
+
+     background: white;
+
+     display: flex;
+
+     flex-direction: column;
+
+     justify-content: center;
+
+     align-items: center;
+
+     z-index: 9999;
+
+ }
+
+
+ .spinner {
+
+     width: 60px;
+
+     height: 60px;
+
+     border: 6px solid #ddd;
+
+     border-top: 6px solid #2c3e50;
+
+     border-radius: 50%;
+
+     animation: spin 1s linear infinite;
+
+ }
+
+
+ @keyframes spin {
+
+     from {
+
+         transform: rotate(0deg);
+
+     }
+
+     to {
+
+         transform: rotate(360deg);
+
+     }
+
+ }
+
+
+
+
+ .network-status {
+
+     text-align: center;
+
+     padding: 10px;
+
+     color: white;
+
+     font-weight: bold;
+
+     display: none;
+
+ }
+
+
+ .online {
+
+     display: block;
+
+     background: green;
+
+ }
+
+
+ .offline {
+
+     display: block;
+
+     background: red;
+
+ }
+
+
+
+
+ footer {
+
+     text-align: center;
+
+     padding: 20px;
+
+     background: #2c3e50;
+
+     color: white;
+
+ }
+
+
+
+ @media(max-width:768px) {
+
+     main {
+
+         width: 95%;
+
+     }
+
+     header h1 {
+
+         font-size: 24px;
+
+     }
+
+     button {
+
+         font-size: 15px;
+
+     }
+
+ }
